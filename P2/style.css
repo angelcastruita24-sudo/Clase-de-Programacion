@@ -1,0 +1,145 @@
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    color: #033E8C;
+    background-color: #EAF6FF;
+}
+
+/* Header y navegación */
+header {
+    background-color: #0277BD;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #A7E0F2;
+}
+
+/* Secciones */
+main {
+    padding: 2rem;
+}
+
+.intro {
+    text-align: center;
+    background: linear-gradient(to bottom right, #B3E5FC, #E1F5FE);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.btn {
+    background-color: #0277BD;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #01579B;
+}
+
+/* Artículo historia */
+#historia article {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: center;
+}
+
+#historia img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+/* Grid de técnicas */
+.grid-tecnicas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 2px solid #B3E5FC;
+    border-radius: 15px;
+    text-align: center;
+    padding: 1rem;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Galería */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.galeria img {
+    width: 300px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    background-color: #01579B;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Responsividad */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    #historia article {
+        flex-direction: column;
+    }
+
+    .galeria img {
+        width: 100%;
+        max-width: 90%;
+    }
+}

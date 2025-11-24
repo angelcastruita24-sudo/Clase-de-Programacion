@@ -1,0 +1,37 @@
+{
+    "personas": [
+        {"nombre": "Carlos Ramírez", "edad": 22, "promedio": 8.9, "genero": "M"},
+        {"nombre": "Fernanda López", "edad": 19, "promedio": 9.3, "genero": "F"},
+        {"nombre": "Jorge Torres", "edad": 17, "promedio": 6.8, "genero": "M"},
+        {"nombre": "Mariana Pérez", "edad": 21, "promedio": 7.4, "genero": "F"},
+        {"nombre": "Roberto Díaz", "edad": 23, "promedio": 5.9, "genero": "M"},
+        {"nombre": "Andrea Muñiz", "edad": 20, "promedio": 9.8, "genero": "F"},
+        {"nombre": "Sofía Gutiérrez", "edad": 18, "promedio": 8.0, "genero": "F"},
+        {"nombre": "Luis Herrera", "edad": 16, "promedio": 7.7, "genero": "M"},
+
+        {"nombre": "Diego Morales", "edad": 24, "promedio": 8.5, "genero": "M"},
+        {"nombre": "Paula Sánchez", "edad": 22, "promedio": 9.1, "genero": "F"},
+        {"nombre": "Ricardo Castillo", "edad": 19, "promedio": 6.0, "genero": "M"},
+        {"nombre": "Nadia Velázquez", "edad": 20, "promedio": 9.4, "genero": "F"},
+        {"nombre": "Héctor Molina", "edad": 17, "promedio": 5.5, "genero": "M"},
+        {"nombre": "Julia Ocampo", "edad": 18, "promedio": 7.8, "genero": "F"},
+        {"nombre": "Tomás Aguirre", "edad": 21, "promedio": 8.2, "genero": "M"},
+        {"nombre": "Natalia Suárez", "edad": 16, "promedio": 9.7, "genero": "F"},
+
+        {"nombre": "Miguel Duarte", "edad": 25, "promedio": 7.0, "genero": "M"},
+        {"nombre": "Alejandra Ríos", "edad": 23, "promedio": 8.8, "genero": "F"},
+        {"nombre": "Felipe Campos", "edad": 18, "promedio": 6.3, "genero": "M"},
+        {"nombre": "Monica Estrada", "edad": 19, "promedio": 9.6, "genero": "F"},
+        {"nombre": "Emilio Cano", "edad": 20, "promedio": 8.1, "genero": "M"},
+        {"nombre": "Valeria Pineda", "edad": 22, "promedio": 7.9, "genero": "F"},
+
+        {"nombre": "Andrés Soto", "edad": 24, "promedio": 9.0, "genero": "M"},
+        {"nombre": "Camila Varela", "edad": 21, "promedio": 8.3, "genero": "F"},
+        {"nombre": "Daniel Robles", "edad": 17, "promedio": 6.6, "genero": "M"},
+        {"nombre": "Elena Zamora", "edad": 18, "promedio": 7.5, "genero": "F"},
+        {"nombre": "Óscar Peña", "edad": 23, "promedio": 5.8, "genero": "M"},
+        {"nombre": "Lucía Márquez", "edad": 20, "promedio": 9.9, "genero": "F"},
+
+        {"nombre": "Angel Casillas", "edad": 18, "promedio": 8.4, "genero":"M"}
+    ]
+}

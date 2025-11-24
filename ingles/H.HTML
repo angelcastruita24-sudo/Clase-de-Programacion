@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    :root {
+      --primary-color: #007bff;
+      --secondary-color: #6c757d;
+      --padding-base: 16px;
+    }
+
+    body {
+      color: var(--primary-color);
+      padding: var(--padding-base);
+    }
+
+    .card {
+      background: var(--secondary-color);
+      padding: calc(var(--padding-base) * 2);
+    }
+
+    .theme-dark {
+      --primary-color: #f8f9fa;
+      --secondary-color: #343a40;
+    }
+
+    @media (max-width: 600px) {
+      :root {
+        --padding-base: 8px;
+      }
+    }
+  </style>
+</head>
+<body class="theme-dark">
+  <div class="card">
+    Tarjeta con tema oscuro y padding adaptado en móvil.
+  </div>
+</body>
+</html>

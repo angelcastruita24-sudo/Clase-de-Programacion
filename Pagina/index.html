@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Directorio de Personas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>LISTA DE CALIF</h1>
+
+    <input type="text" id="buscar" placeholder="Buscar por nombre..." onkeyup="buscarPersona()">
+
+    <div class="botones">
+        <button onclick="mostrarTodos()">Todos</button>
+        <button onclick="mayoresDeEdad()">Mayores de E.</button>
+        <button onclick="menoresDeEdad()">Menores de E.</button>
+        <button onclick="aprobados()">Aprobados</button>
+        <button onclick="reprobados()">Reprobados</button>
+        <button onclick="soloHombres()">Hombres</button>
+        <button onclick="soloMujeres()">Mujeres</button>
+        <button onclick="limpiar()">Borrar</button>
+    </div>
+
+    <div id="resultado"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
